@@ -25,7 +25,7 @@ class CardWebController extends Controller
         return view('voyagers.landing', compact('guides', 'categories', 'cards'));
     }
 
-    // 2. HALAMAN ADMIN: DAFTAR KARTU PER KATEGORI (READ)
+   // 2. HALAMAN ADMIN: DAFTAR KARTU PER KATEGORI (READ)
     public function index(Request $request)
     {
         $categories = Category::withCount('cards')->get();

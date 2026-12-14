@@ -5,12 +5,22 @@ namespace Database\Seeders;
 use App\Models\Category;
 use App\Models\Card;
 use App\Models\GameGuide;
+use App\Models\User;
 use Illuminate\Database\Seeder;
+use Illuminate\Support\Facades\Hash;
 
 class DatabaseSeeder extends Seeder
 {
-    public function run(): void
+    
+public function run(): void
     {
+        User::updateOrCreate(
+        ['email' => 'admin@voyagers.com'],
+        [
+            'name' => 'Kapten Admin',
+            'password' => Hash::make('voyagers123'),
+        ]
+    );
         // 1. Seed 4 Kategori Kartu
         $action = Category::create([
             'name' => 'Action Card',
