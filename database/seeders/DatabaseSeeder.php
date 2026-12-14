@@ -42,6 +42,13 @@ public function run(): void
             'description' => 'Berisi tantangan yang harus diselesaikan pemain dalam batas waktu tertentu untuk memperoleh hadiah berupa Koin atau Artefak.'
         ]);
 
+        $battle = Category::create([
+            'name' => 'Battle Card',
+            'description' => 'Berisi kartu yang digunakan dalam pertarungan antar pemain.'
+        ]);
+
+        
+
         // 2. Seed Contoh Kartu Awal (sesuai format target_name Unity)
         Card::create([
             'category_id' => $action->id,
