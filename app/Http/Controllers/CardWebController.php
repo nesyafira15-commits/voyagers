@@ -111,4 +111,12 @@ class CardWebController extends Controller
 
         return redirect()->route('cards.index')->with('success', 'Kartu berhasil dihapus!');
     }
+
+    // HALAMAN WEBAR SCANNER & RIWAYAT KARTU PEMAIN
+    public function scanner()
+    {
+        $cards = Card::with('category')->orderBy('target_name', 'asc')->get();
+        return view('voyagers.scanner', compact('cards'));
+    }
 }
+

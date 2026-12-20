@@ -124,6 +124,7 @@
             <a href="#sinopsis" class="btn btn-sm btn-outline-light">Sinopsis</a>
             <a href="#guide" class="btn btn-sm btn-outline-light">Game Guide</a>
             <a href="#katalog" class="btn btn-sm btn-outline-light">Katalog Kartu</a>
+            <a href="{{ route('ar.scanner') }}" class="btn btn-sm btn-warning fw-bold">📷 Scan AR</a>
             @auth
                 <a href="{{ route('cards.index') }}" class="btn btn-sm btn-gold">Dashboard Admin</a>
             @else
@@ -167,7 +168,7 @@
     </div>
 
     <ul class="nav nav-pills justify-content-center guide-pills gap-2 mb-4" id="guideTab" role="tablist">
-        @foreach(['Setup', 'Movement', 'Checkpoints', 'Scoring'] as $idx => $sec)
+        @foreach(['Setup', 'Movement', 'Checkpoints', 'Scoring', 'Battle' , 'Cards'] as $idx => $sec)
             <li class="nav-item" role="presentation">
                 <button class="nav-link {{ $idx === 0 ? 'active' : '' }}"
                         id="tab-{{ $sec }}"
@@ -181,7 +182,7 @@
     </ul>
 
     <div class="tab-content mx-auto" style="max-width: 850px;">
-        @foreach(['Setup', 'Movement', 'Checkpoints', 'Scoring'] as $idx => $sec)
+        @foreach(['Setup', 'Movement', 'Checkpoints', 'Scoring', 'Battle','Cards'] as $idx => $sec)
             <div class="tab-pane fade {{ $idx === 0 ? 'show active' : '' }}" id="pane-{{ $sec }}" role="tabpanel">
                 @if(isset($guides[$sec]))
                     @foreach($guides[$sec] as $item)

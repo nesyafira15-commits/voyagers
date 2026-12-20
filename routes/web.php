@@ -16,3 +16,6 @@ Route::post('/logout', [AuthController::class, 'logout'])->name('logout');
 Route::middleware('auth')->group(function () {
     Route::resource('/admin/cards', CardWebController::class)->except(['show']);
 });
+
+// Halaman WebAR Scanner & Inventaris Kartu Pemain
+Route::get('/ar-scanner', [CardWebController::class, 'scanner'])->name('ar.scanner');

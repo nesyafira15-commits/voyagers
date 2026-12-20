@@ -347,6 +347,68 @@ public function run(): void
                 'created_at' => now(),
                 'updated_at' => now(),
             ],
+            [
+                'section' => 'Battle',
+                'title' => 'Mekanisme Battle dan Perebutan Hadiah',
+                'content' => "Battle merupakan mekanisme pertarungan antar pemain untuk menentukan pemenang dan memperebutkan hadiah.
+
+                Kondisi Terjadinya Battle
+
+                Battle terjadi apabila seorang pemain berhenti tepat pada posisi yang sedang ditempati pemain lain. Pemain yang hanya melewati posisi tersebut tidak perlu melakukan Battle.
+
+                Pemain yang lebih dahulu menempati posisi tersebut menjadi juara bertahan, sedangkan pemain yang baru datang menjadi penantang. Jika terdapat beberapa pemain pada posisi yang sama, penantang hanya perlu melawan juara bertahan. Pemenang Battle selanjutnya menjadi juara bertahan di posisi tersebut.
+
+                Mekanisme Battle
+
+                Battle dilakukan menggunakan dadu digital melalui fitur Augmented Reality (AR) dengan ketentuan berikut:
+                1. Penantang melempar dadu Battle terlebih dahulu.
+                2. Jika penantang mendapatkan simbol Bom, penantang langsung memenangkan Battle tanpa perlu melakukan lemparan dari juara bertahan.
+                3. Jika penantang mendapatkan angka biasa (1–5), juara bertahan harus melempar dadu Battle.
+                4. Jika juara bertahan mendapatkan simbol Bom, juara bertahan langsung memenangkan Battle.
+                5. Jika kedua pemain mendapatkan angka yang sama, kedua pemain harus mengulang lemparan hingga diperoleh pemenang.
+
+                Hadiah Battle
+
+                Pemenang Battle berhak memilih salah satu dari dua hadiah berikut:
+
+                1. Mengambil Koin
+                Pemenang dapat mengambil maksimal tiga koin dari pemain yang kalah. Jika jumlah koin pemain yang kalah kurang dari tiga, pemenang hanya dapat mengambil koin yang tersedia.
+
+                2. Mengambil Kartu
+                Pemenang dapat mengambil satu kartu dari koleksi pemain yang kalah. Pemenang boleh memilih jenis kartu yang ingin diambil, yaitu Action, Special, atau Artefak, tetapi tidak diperbolehkan melihat isi kartu sebelum mengambilnya.
+
+                Kartu yang diperoleh melalui Battle langsung menjadi milik pemenang dan dapat digunakan sesuai ketentuan masing-masing kartu. Kartu Action dan Special dapat langsung digunakan pada giliran yang sama apabila persyaratan penggunaannya terpenuhi. Sementara itu, Artefak yang diperoleh langsung menjadi milik pemenang dan diperhitungkan dalam skor akhir.
+
+                Perlindungan Harta
+
+                Pemain yang kalah dapat menggunakan kartu Action Kalah dalam Pertarungan, Harta Tetap Amanuntuk melindungi seluruh koin dan kartu yang dimilikinya. Jika kartu tersebut digunakan, pemenang Battle tidak memperoleh hadiah apa pun.",
+                'created_at' => now(),
+                'updated_at' => now(),
+
+            ],
+            [
+
+                'section' => 'Cards',
+                'title' => 'Jenis dan Fungsi Kartu',
+                'content' => "Mission Cards (Kartu Misi)
+
+                Kartu Misi berisi tantangan yang harus diselesaikan pemain dalam batas waktu tertentu untuk memperoleh hadiah berupa Koin atau Artefak.
+
+                Action Cards (Kartu Aksi)
+
+                Kartu Aksi memberikan pemain kemampuan untuk melakukan serangan maupun pertahanan yang dapat memengaruhi jalannya permainan. Setiap kartu hanya dapat digunakan satu kali.
+
+                Special Cards (Kartu Spesial)
+
+                Kartu Spesial memberikan efek khusus yang dapat membantu pemain selama permainan atau memengaruhi perolehan skor akhir.
+
+                Artefact Cards (Kartu Artefak)
+
+                Kartu Artefak merepresentasikan lima benda pusaka yang menjadi bagian dari petualangan VOYAGERS. Setiap Artefak memiliki nilai sebesar 5 poin dalam penghitungan skor akhir.",
+                'created_at' => now(),
+                'updated_at' => now(),
+
+            ],
         ]);
     }
 }
